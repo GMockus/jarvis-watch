@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Jarvis Watch — Everything</title>
+<description>Everything Jarvis watches for Gary: Hebron, river and roads, reelection watches, competitor stores, MemoMind, software deals, ammunition and equipment. Private matters (health, money, subscriptions, family) are excluded.</description>
+<language>en-us</language>
+<lastBuildDate>Tue, 22 Dec 2026 20:31:00 -0500</lastBuildDate>
+<item><title>[River] Buckeye Lake gauge drops 1.50 ft in 24 hours</title><description>889.36 ft at 1:30 p.m. EST Dec 22, down 1.50 ft in 24h (provisional; gauge correction possible). South Fork 4.09 ft, falling, well below flood stage. No flood warnings.</description><pubDate>Tue, 22 Dec 2026 14:13:00 -0500</pubDate><guid isPermaLink="false">jw-20261222-river</guid></item>
+<item><title>[Hebron] Conditions clear Dec 22 afternoon</title><description>I-70 at SR 37/SR 79 clear; 57.7F, no precipitation; air quality Moderate (AQI 62-67); no NWS alerts.</description><pubDate>Tue, 22 Dec 2026 13:55:00 -0500</pubDate><guid isPermaLink="false">jw-20261222-conditions</guid></item>
+<item><title>[MemoMind] Prolo confirms ring works with MemoMind One</title><description>Prolo replied Dec 22 confirming BLE HID (HOGP), HID Service 0x1812, users navigating MemoMind One successfully, customizable keyboard gestures via Prolo Studio. No purchase decided.</description><pubDate>Tue, 22 Dec 2026 11:09:00 -0500</pubDate><guid isPermaLink="false">jw-20261222-prolo</guid></item>
+<item><title>[Hebron] Annual Organizational Meeting January 4, 2027</title><description>5:30 p.m., first Council Meeting 6:00 p.m.</description><pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate><guid isPermaLink="false">jw-20270104-org</guid></item>
+</channel>
+</rss>
