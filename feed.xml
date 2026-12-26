@@ -5,7 +5,49 @@
     <link>https://github.com/GMockus/jarvis-watch</link>
     <description>Everything Jarvis watches for Gary: Hebron, river and roads, reelection watches, competitor stores, MemoMind, software deals, ammunition and equipment. Private matters (health, money, subscriptions, family) are excluded.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:57:08 -0500</lastBuildDate>
+    <item>
+      <title>[Sensors] Extra Hebron sensors: air cleared, no outage or quakes Dec 26</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>2:38 a.m. EST Dec 26: AEP Ohio shows no outage in Hebron 43025 and Licking County 0 customers out / 0 cases. Extra PurpleAir context cleared: 1-hour AQI Newark 0 (low confidence), Millersport 3, Pleasantville 3; 1-day 1, 34, 30 - no regional episode. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 49.97 ft at 1:00 a.m., up from 49.88 ft Dec 25, within its recent range.</description>
+      <pubDate>Sat, 26 Dec 2026 02:38:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-extra-sensors</guid>
+    </item>
+    <item>
+      <title>[Hebron] Roads bare and clear early Dec 26; village air Good</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>OHGO all clear about 1:55 a.m. EST Dec 26: no closures, serious crashes, flooding or icy-lane reports on I-70 at SR 37/SR 79/SR 13; cameras show lanes and ramps bare with patchy snow on grass/shoulders only, good visibility, air 30.2-31.5F, no precipitation and no active NWS alerts for Hebron/Licking County. Village PurpleAir sensors Good, 1-hour AQI 2, 5, 2. Coverage degraded: ODOT RWIS pavement temperature remained unreadable, so pavement temperature is unverified.</description>
+      <pubDate>Sat, 26 Dec 2026 01:55:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-conditions</guid>
+    </item>
+    <item>
+      <title>[River] South Fork down to 3.58 ft; Buckeye Lake steady</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>South Fork Licking River near Hebron 3.58 ft at 12:15 a.m. EST Dec 26, falling (down 0.70 ft in 24 hours), 7.42 ft below the 11 ft flood stage; no flood warnings for Licking County. Buckeye Lake 889.36 ft at 12:30 a.m., steady over 24 hours (provisional USGS).</description>
+      <pubDate>Sat, 26 Dec 2026 00:15:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-river</guid>
+    </item>
+    <item>
+      <title>[Reelection] Mayor's Supreme Court video noted; HB 176 awaiting governor</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 25 Mayor Mockus watch refresh added four notices, including Mayor Mockus's Dec 16 video update on the Ohio Supreme Court outcome (nearly $1M / no taxation without representation framing; she said she will reach out to Union Township trustees in the new year) and the Dec 24 children's coloring-contest winners. Aggregate Neighborhood Watch sentiment quiet Dec 23-25, no new posts since Dec 13. HB 176 was still awaiting the governor Dec 24-25, no signing or veto confirmed; grants unchanged at at least $3.95M. Mason watch Dec 25 again found no Clifford Mason or Hebron mention on the Licking County GOP website; the party Facebook page remains unreadable, so that coverage is unverified, not all-clear.</description>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261225-reelection</guid>
+    </item>
+    <item>
+      <title>[MemoMind] Conversate plugin built Dec 25; install whitelist-blocked</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Built Dec 25 at Gary's request: Conversate, an Even G2-style conversation aid for MemoMind - 12-second microphone chunks transcribed with Gary's own OpenAI key, HUD transcript plus one AI cue per chunk, prep notes and a summary on stop, audio not stored. Install remains blocked by the MemoMind Developer Workspace whitelist; microphone capture alongside Web Bridge is unverified on the glasses.</description>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261225-memomind-conversate</guid>
+    </item>
+    <item>
+      <title>[Ammo] SK Rifle Match brick sells out at MidwayUSA; no cheaper brick</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 25 Kincaid ammo check: the MidwayUSA SK Rifle Match brick at $129.99, in stock Dec 23, is now out of stock - the only change. SK Long Range Match brick still out of stock at Target Sports USA ($109.99 target), Brownells $129.99 and MidwayUSA $149.99; Norma TAC-22 unchanged. No cheaper shippable brick, restock, or new purchasable SK lot found.</description>
+      <pubDate>Fri, 25 Dec 2026 09:21:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261225-ammo</guid>
+    </item>
     <item>
       <title>[Sensors] Extra Hebron sensors: county outage cleared, no quakes Dec 25</title>
       <link>https://github.com/GMockus/jarvis-watch</link>
