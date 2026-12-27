@@ -5,7 +5,35 @@
     <link>https://github.com/GMockus/jarvis-watch</link>
     <description>Everything Jarvis watches for Gary: Hebron, river and roads, reelection watches, competitor stores, MemoMind, software deals, ammunition and equipment. Private matters (health, money, subscriptions, family) are excluded.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:57:08 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:57:00 -0500</lastBuildDate>
+    <item>
+      <title>[MemoMind] Spoken reminders stay in MemoMind app; linked calendar shows alongside</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 26: reminders spoken to the MemoMind glasses become to-do items in the MemoMind app only - not Apple Reminders, and Jarvis cannot see them. There is no direct to-do import/sync from Apple Reminders, Google Tasks or Todoist, but a linked calendar (phone system, Google, Outlook or CalDAV/iCloud) displays its events alongside the MemoMind to-dos.</description>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-memomind-todos</guid>
+    </item>
+    <item>
+      <title>[Sensors] Extra Hebron sensors Dec 26 morning: no outage, no quakes, air low regionally</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>9:59 a.m. EST Dec 26: AEP Ohio shows no outage in Hebron 43025 and Licking County 0 customers out / 0 cases. Extra PurpleAir context: 1-hour AQI Newark 1 (low confidence), Millersport 7, Pleasantville 8; 1-day 1, 30, 27 - no regional episode, so the village PWD sensor's Moderate reading that morning appears local, not regional. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 49.95 ft at 9:00 a.m., from 49.97 ft at 1:00 a.m., within its recent range. Note: road, extra-sensor and river checks now run once daily in the morning.</description>
+      <pubDate>Sat, 26 Dec 2026 09:59:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-extra-sensors-am</guid>
+    </item>
+    <item>
+      <title>[Hebron] Roads dry and bare Dec 26 morning; one village air sensor Moderate</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>OHGO all clear about 9:55 a.m. EST Dec 26: no closures, serious crashes, flooding or icy-lane reports on I-70 at SR 37/SR 79/SR 13; cameras show dry bare lanes and ramps, patchy snow on grass/shoulders only, good visibility, air 34.2F, no precipitation and no active NWS alerts for Hebron/Licking County. Village PurpleAir 1-hour AQI 8, 60, 13 - the PWD Storage Garage sensor Moderate while the other two stayed Good. Coverage degraded: ODOT RWIS pavement temperature remained unreadable, so pavement temperature is unverified.</description>
+      <pubDate>Sat, 26 Dec 2026 09:55:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-conditions-am</guid>
+    </item>
+    <item>
+      <title>[River] South Fork down to 3.47 ft; Buckeye Lake steady Dec 26</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>South Fork Licking River near Hebron 3.47 ft at 7:00 a.m. EST Dec 26, falling, about 7.53 ft below the 11 ft flood stage; no flood warnings for Licking County. Buckeye Lake 889.36 ft at 5:30 a.m., steady over 24 hours (provisional USGS).</description>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261226-river-am</guid>
+    </item>
     <item>
       <title>[Sensors] Extra Hebron sensors: air cleared, no outage or quakes Dec 26</title>
       <link>https://github.com/GMockus/jarvis-watch</link>
