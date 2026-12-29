@@ -5,7 +5,56 @@
     <link>https://github.com/GMockus/jarvis-watch</link>
     <description>Everything Jarvis watches for Gary: Hebron, river and roads, reelection watches, competitor stores, MemoMind, software deals, ammunition and equipment. Private matters (health, money, subscriptions, family) are excluded.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <item>
+      <title>[Software] Free lifetime offers Dec 28: OnlyScans, PhotoWoven, Star Map Guide</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 28 Reddit software-deals sweep reported free-lifetime macOS/iOS offers, nothing bought or redeemed: OnlyScans lifetime free until Jan 1, 2027, PhotoWoven Personal Lifetime free until Jan 2, 2027 (limited activations), and Star Map Guide Lifetime Pro free if activated in-app before Jan 31, 2027. A Docuria macOS offer window was closing Dec 28.</description>
+      <pubDate>Mon, 28 Dec 2026 12:19:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-software</guid>
+    </item>
+    <item>
+      <title>[Competitors] Game Table Adventures free New Year's Eve party Dec 31; Monday hours holding</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 28 check: Game Table Adventures announced (Dec 24 post) a free-entry New Year's Eve party Dec 31, noon-midnight, potluck snacks, board/card games, hobby and craft tables, BYOB 21+, open call for game hosts. Regular hours restated Mon-Thu noon-9, Fri noon-10, Sat 10-10, Sun noon-8, confirming the Monday extension; Facebook listing still lags at Mon 12-8. No distress signal. Comic Shop Plus Dec 28 check found only seasonal Dec 23-24 posts (expired Christmas Eve 20% comics sale, noon-4 close), no material change.</description>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-gta</guid>
+    </item>
+    <item>
+      <title>[Hebron] Microsoft Hebron site: no material change Dec 28; HB 176 decision window to about Jan 1</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>First weekly Microsoft Hebron run Dec 28: no material change vs Dec 23 baseline - Microsoft Local latest update still October 2026, Dec 14 P&amp;Z and Dec 28 council agendas carry no campus item, no new Hebron-specific EPA/PUCO/AEP filing, power contract, tracker progress or jobs signal found. Coverage degraded: EPA/PUCO searched via web only, satellite via trackers only. HB 176 still awaiting Governor DeWine, decision window about Jan 1, 2027.</description>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-microsoft</guid>
+    </item>
+    <item>
+      <title>[Reelection] Dispatch guest opinion urges HB 176 veto; sentiment quiet Dec 25-28</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 28 Mayor Mockus watch refresh added a Dec 28 Columbus Dispatch guest opinion urging Governor DeWine to veto HB 176, still awaiting action since Dec 21; split verdict stands, tax side does not touch Microsoft Hebron, power side live exposure. Aggregate Neighborhood Watch sentiment quiet Dec 25-28 (one loose-dog post, no village-government themes). Grants unchanged at at least $3.95M.</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-reelection</guid>
+    </item>
+    <item>
+      <title>[Sensors] Extra Hebron sensors Dec 28: regional air over 100, no outage or quakes</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>About 8:00 a.m. EST Dec 28: AEP Ohio shows no outage in Hebron 43025 and no customers affected in Licking County. Extra PurpleAir context shows a regional episode: Millersport/Buckeye Lake 1-hour AQI 103 (10-min 118, 1-day 56), Pleasantville/Thurston 96 (10-min 112, 1-day 52), Newark 7 at 5% confidence (unreliable) - so the village spike that morning was regional, not village-only. Episode open, all-clear owed at 100 or below. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 49.96 ft at 7:00 a.m., from 49.98 ft Dec 27, within its recent range.</description>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-extra-sensors</guid>
+    </item>
+    <item>
+      <title>[Hebron] Roads clear Dec 28 morning; village air crosses 100</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>OHGO about 7:55 a.m. EST Dec 28: no incident, closure, construction or flooding/icy-lane icons on I-70 at SR 37/SR 79 or US 40/SR 79/SR 37/SR 13, flow green, air 36.7F, no precipitation, no active NWS alerts for Hebron/Licking County. Village PurpleAir 1-hour AQI crossed the alert line: Water Plant roof 105, PWD Storage Garage 100, WRF 94 - episode open, all-clear owed at 100 or below. Coverage degraded: OHGO cameras were not displayed at SR 37/SR 79/SR 13 and ODOT RWIS pavement temperature remained unreadable, so surface/pavement temperature is unverified.</description>
+      <pubDate>Mon, 28 Dec 2026 07:55:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-conditions</guid>
+    </item>
+    <item>
+      <title>[River] South Fork 3.27 ft Dec 28; Buckeye Lake steady</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>South Fork Licking River near Hebron 3.27 ft at 7:15 a.m. EST Dec 28, falling, 7.73 ft below the 11 ft flood stage; no flood warnings for Licking County. Buckeye Lake 889.33 ft at 6:30 a.m., steady over 24 hours (provisional USGS).</description>
+      <pubDate>Mon, 28 Dec 2026 07:15:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261228-river</guid>
+    </item>
     <item>
       <title>[Sensors] Extra Hebron sensors Dec 27: Millersport air Moderate, no outage or quakes</title>
       <link>https://github.com/GMockus/jarvis-watch</link>
@@ -166,55 +215,6 @@
       <description>Weekly Monday watch added Dec 23 covering Microsoft Hebron construction, village planning/council items, Ohio EPA, PUCO and AEP filings, HB 176 energized-date treatment, satellite-visible progress and jobs signals; quiet unless material change.</description>
       <pubDate>Wed, 23 Dec 2026 11:00:00 -0500</pubDate>
       <guid isPermaLink="false">jw-20261223-microsoft-watch</guid>
-    </item>
-    <item>
-      <title>[River] Buckeye Lake gauge drops 1.50 ft in 24 hours</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>889.36 ft at 1:30 p.m. EST Dec 22, down 1.50 ft in 24h (provisional; gauge correction possible after three flat days). South Fork 4.09 ft, falling, well below flood stage. No flood warnings.</description>
-      <pubDate>Tue, 22 Dec 2026 14:13:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261222-river</guid>
-    </item>
-    <item>
-      <title>[Hebron] Conditions clear Dec 22 afternoon</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>I-70 at SR 37/SR 79 clear and free-flowing; 57.7F, no precipitation; village air quality Moderate (AQI 62-67); no NWS alerts for Hebron.</description>
-      <pubDate>Tue, 22 Dec 2026 13:55:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261222-conditions</guid>
-    </item>
-    <item>
-      <title>[MemoMind] Prolo confirms ring works with MemoMind One</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Prolo replied Dec 22 confirming BLE HID (HOGP), HID Service 0x1812, users navigating MemoMind One successfully, customizable keyboard gestures via Prolo Studio. No purchase decided.</description>
-      <pubDate>Tue, 22 Dec 2026 11:09:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261222-prolo</guid>
-    </item>
-    <item>
-      <title>[Hebron] Village Santa mailbox post surfaced</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Dec 22 Hebron Watch refresh found a newly surfaced Nov 25 village post: Santa beside a red Letters to Santa mailbox. No new meetings, notices, or police posts that run.</description>
-      <pubDate>Tue, 22 Dec 2026 08:01:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261222-hebronwatch</guid>
-    </item>
-    <item>
-      <title>[MemoMind] MemoMind One delivered Dec 21</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Delivered Monday Dec 21 at 1:18 p.m. ET, ahead of estimate. Discreet control: KiWear officially supported; PageFlip OmniRing compatibility unproven; head gestures and temple patterns are the free options.</description>
-      <pubDate>Mon, 21 Dec 2026 13:18:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261221-memomind-delivered</guid>
-    </item>
-    <item>
-      <title>[Competitors] Comic Shop Plus: no material change Dec 21</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Weekly check found no material change and no sign of distress at Comic Shop Plus, Newark.</description>
-      <pubDate>Mon, 21 Dec 2026 11:01:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261221-csp</guid>
-    </item>
-    <item>
-      <title>[Equipment] Longshot Marksman 300 listed $346.79</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>BattleHawk Armory listed the Longshot Marksman 300 at $346.79 on Dec 21 (seller page unverified, bot wall); Yellowstone $377.36. No purchase decided.</description>
-      <pubDate>Mon, 21 Dec 2026 09:19:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261221-longshot</guid>
     </item>
   </channel>
 </rss>
