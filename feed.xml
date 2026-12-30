@@ -5,7 +5,35 @@
     <link>https://github.com/GMockus/jarvis-watch</link>
     <description>Everything Jarvis watches for Gary: Hebron, river and roads, reelection watches, competitor stores, MemoMind, software deals, ammunition and equipment. Private matters (health, money, subscriptions, family) are excluded.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <item>
+      <title>[Hebron] Dec 28 Council meeting video posted Dec 29</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 29 Hebron Watch refresh found one new item: the Village of Hebron posted the video of its Dec 28, 2026 Council meeting to YouTube (https://www.youtube.com/watch?v=T3E1eJ027pg); no digest or meeting notes yet. Nothing new in Village News, Village Facebook, or Hebron Police Department items that check.</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261229-hebronwatch</guid>
+    </item>
+    <item>
+      <title>[Sensors] Extra Hebron sensors Dec 29: regional air all-clear, no Hebron outage or quakes</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>About 8:00 a.m. EST Dec 29: regional PurpleAir all-clear, closing the Dec 28 episode - Millersport/Buckeye Lake 1-hour AQI 73 (1-day 65, was 103 Dec 28), Pleasantville/Thurston 72 (1-day 61), Newark Hudson Ave 2 at 3% confidence (unreliable); no regional sensor over 100. AEP Ohio: no customers affected in Hebron 43025; Licking County fewer than 5 customers out, none in Hebron. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 50.00 ft at 7:00 a.m., from 49.96 ft Dec 28, within its recent range.</description>
+      <pubDate>Tue, 29 Dec 2026 08:02:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261229-extra-sensors</guid>
+    </item>
+    <item>
+      <title>[Hebron] Roads clear Dec 29; village air all-clear, Moderate</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>OHGO all clear about 7:55 a.m. EST Dec 29: no incidents, closures, construction, flooding or icy-lane reports on I-70 at SR 37/SR 79 or US 40/SR 79/SR 37/SR 13, flow green, cameras dry with no snow, air about 29-30F, no precipitation and no active NWS alerts for Hebron/Licking County. Village PurpleAir all-clear: 1-hour AQI Water Plant Roof 64, PWD Storage Garage 69, WRF 61 (Moderate), closing the Dec 28 episode that peaked at Roof 105. Coverage degraded: ODOT RWIS pavement temperature remained unreadable and SR 13/rest-area cameras were not displayed, so pavement temperature is unverified.</description>
+      <pubDate>Tue, 29 Dec 2026 07:55:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261229-conditions</guid>
+    </item>
+    <item>
+      <title>[River] South Fork 3.21 ft Dec 29; Buckeye Lake steady</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>South Fork Licking River near Hebron 3.21 ft at 6:15 a.m. EST Dec 29, falling, 7.79 ft below the 11 ft flood stage; no flood warnings, watches or advisories for Licking County. Buckeye Lake 889.33 ft at 12:30 a.m., steady over 24 hours (provisional USGS).</description>
+      <pubDate>Tue, 29 Dec 2026 06:15:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261229-river</guid>
+    </item>
     <item>
       <title>[Software] Free lifetime offers Dec 28: OnlyScans, PhotoWoven, Star Map Guide</title>
       <link>https://github.com/GMockus/jarvis-watch</link>
@@ -187,34 +215,6 @@
       <description>OHGO all clear at 2:02 a.m. EST Dec 24: no incidents, closures, flooding or icy lanes on I-70 at SR 37/SR 79; cameras wet in light rain, 59F, visibility 10 miles. Village PurpleAir sensors Good, 1-hour AQI 1-2 (1-day 54-57). Coverage degraded: ODOT RWIS pavement temperature remained unreadable, a known gap, so pavement temperature is unverified.</description>
       <pubDate>Thu, 24 Dec 2026 02:02:00 -0500</pubDate>
       <guid isPermaLink="false">jw-20261224-conditions</guid>
-    </item>
-    <item>
-      <title>[Sensors] Extra Hebron sensors: no Hebron outage, no quakes Dec 24</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>2:00 a.m. EST Dec 24: AEP Ohio shows no outage in Hebron 43025; the sole Licking County case is 95 customers out north of Newark after a vehicle accident Dec 23 evening, restoration still assessing. Extra PurpleAir context low: 1-hour AQI Newark 0 (low confidence), Millersport 1, Pleasantville 1; 1-day 1, 55, 53 - no regional episode. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 49.83 ft at 1:00 a.m., essentially unchanged from 49.84 ft, within its recent range.</description>
-      <pubDate>Thu, 24 Dec 2026 02:00:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261224-extra-sensors</guid>
-    </item>
-    <item>
-      <title>[MemoMind] Developer Workspace whitelist-gated; application in</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Dec 23: the Jarvis HUD plugin cannot install yet because MemoMind Developer Workspace is a whitelist-gated closed beta; a whitelist/closed-beta application was submitted, selection by email if chosen, and no public App Store or marketplace date has been published. MemoMind updates arrive roughly monthly, with app 1.3.85 in early December.</description>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261223-memomind-whitelist</guid>
-    </item>
-    <item>
-      <title>[Reelection] Solicitor-rules notice; sentiment quiet Dec 23</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Dec 23 Mayor Mockus watch refresh: village Dec 14 notice points residents to new door-to-door solicitor rules (no rule text in the notice); aggregate Neighborhood Watch sentiment quiet Dec 20-21, no new posts since Dec 13. Mason watch Dec 23 again found no Clifford Mason mention on the Licking County GOP website and no evidence he holds a party role; the party Facebook page remains unreadable, so that coverage is unverified, not all-clear.</description>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261223-reelection</guid>
-    </item>
-    <item>
-      <title>[Hebron] Microsoft Hebron site watch added</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Weekly Monday watch added Dec 23 covering Microsoft Hebron construction, village planning/council items, Ohio EPA, PUCO and AEP filings, HB 176 energized-date treatment, satellite-visible progress and jobs signals; quiet unless material change.</description>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261223-microsoft-watch</guid>
     </item>
   </channel>
 </rss>
