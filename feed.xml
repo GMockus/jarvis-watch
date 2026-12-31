@@ -5,7 +5,49 @@
     <link>https://github.com/GMockus/jarvis-watch</link>
     <description>Everything Jarvis watches for Gary: Hebron, river and roads, reelection watches, competitor stores, MemoMind, software deals, ammunition and equipment. Private matters (health, money, subscriptions, family) are excluded.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:56:00 -0500</lastBuildDate>
+    <item>
+      <title>[Hebron] Jan 4 Organizational Meeting confirmed 6:00 p.m., Council immediately after</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 30 Hebron Watch refresh: the Village's Dec 28 Facebook post and Dec 7 Council summary notice both state the Jan 4, 2027 Annual Organizational Meeting at 6:00 p.m. followed by the first Council Meeting, conflicting with an earlier Dec 14 notice of 5:30/6:00 p.m.; later Dec 30 confirmation settled it at 6:00 p.m. Organizational, Council immediately after. The Dec 7 Council digest is now present (Ordinance 23-26 second reading, Ordinance 25-26 3% pay first reading, neither adopted that night).</description>
+      <pubDate>Wed, 30 Dec 2026 14:06:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261230-hebronwatch</guid>
+    </item>
+    <item>
+      <title>[Reelection] Dec 7 Council entered record; HB 176 still awaiting governor, Jan 1 deadline</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 30 Mayor Mockus watch refresh: the Dec 7, 2026 Council meeting entered the record from its posted AI-generated summary (Reported, not Verified) - 2026 Volunteer of the Year proclamation and a new named annual award, Ordinance 23-26 second reading, Ordinance 25-26 (3% pay, excluding Administrator/CFO/Utility Director) first reading, 5-0 vote to draft Raybar R-2 to M-1 rezoning, noise/data-center-ordinance research, Public Works Superintendent resignation (to Reynoldsburg), and RITA income-tax exploration at about half in-house cost. Three legislation-archive items newly listed (Ordinance 23-26, Ordinance 26-26 budget amendments, Resolution 26-16 amounts/rates; passage Reported pending Dec 28 summary/video; Ordinance 25-26 still absent). HB 176 still awaiting Gov. DeWine Dec 30 - his Dec 29 signs/vetoes release did not include it, Jan 1, 2027 deadline after which it becomes law unsigned; tax side does not touch Microsoft Hebron, power side live exposure. Aggregate Neighborhood Watch sentiment quiet Dec 28-30, no new posts since the Dec 27 loose-dog sighting. Grants unchanged at at least $3.95M.</description>
+      <pubDate>Wed, 30 Dec 2026 09:30:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261230-reelection</guid>
+    </item>
+    <item>
+      <title>[Mason] No filing found Dec 30; no evidence of Licking County GOP role, coverage degraded</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>Dec 30 Clifford Mason watch refresh (8:45 a.m. EST): no Mason filing found and no evidence he holds a Licking County GOP role - party website, News and Events and Your GOP pages carry no Mason mention and no Hebron endorsement or event. Coverage degraded, not all-clear: party Facebook only the Dec 29 post was readable (courthouse/Rick Black retirement, no Mason/Hebron), older December posts blocked signed-out.</description>
+      <pubDate>Wed, 30 Dec 2026 08:45:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261230-mason</guid>
+    </item>
+    <item>
+      <title>[Sensors] Extra Hebron sensors Dec 30: regional air Moderate, no outage or quakes</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>About 8:00 a.m. EST Dec 30: AEP Ohio no customers affected in Hebron 43025 or Licking County (statewide 57 out in 2 cases). Extra PurpleAir context: Millersport/Buckeye Lake 1-hour AQI 65 (1-day 65), Pleasantville/Thurston 65 (1-day 63), Newark Hudson Ave 1 at 2% confidence (unreliable); no regional sensor over 100. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 50.09 ft at 7:00 a.m., from 50.00 ft Dec 29, within its recent range.</description>
+      <pubDate>Wed, 30 Dec 2026 08:01:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261230-extra-sensors</guid>
+    </item>
+    <item>
+      <title>[Hebron] Roads clear Dec 30; village air Moderate</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>OHGO all clear about 7:55 a.m. EST Dec 30: no incidents, closures, construction, flooding or icy-lane reports on I-70 at SR 37/SR 79 or US 40/SR 79/SR 37/SR 13, flow green, cameras dry/clear with no snow or ice, air about 28F, no precipitation and no active NWS alerts for Hebron/Licking County. Village PurpleAir 1-hour AQI 57, 64, 60 (Moderate), no episode. Coverage degraded: ODOT RWIS pavement temperature remained unreadable, so pavement temperature is unverified.</description>
+      <pubDate>Wed, 30 Dec 2026 07:55:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261230-conditions</guid>
+    </item>
+    <item>
+      <title>[River] South Fork 3.15 ft Dec 30; Buckeye Lake steady</title>
+      <link>https://github.com/GMockus/jarvis-watch</link>
+      <description>South Fork Licking River near Hebron 3.15 ft at 2:15 a.m. EST Dec 30, falling/steady, about 7.85 ft below the 11 ft flood stage; no flood warnings, watches or advisories for Licking County. Buckeye Lake 889.31 ft at 1:30 a.m., steady over 24 hours (provisional USGS).</description>
+      <pubDate>Wed, 30 Dec 2026 07:52:00 -0500</pubDate>
+      <guid isPermaLink="false">jw-20261230-river</guid>
+    </item>
     <item>
       <title>[Hebron] Dec 28 Council meeting video posted Dec 29</title>
       <link>https://github.com/GMockus/jarvis-watch</link>
@@ -173,48 +215,6 @@
       <description>Dec 25 Kincaid ammo check: the MidwayUSA SK Rifle Match brick at $129.99, in stock Dec 23, is now out of stock - the only change. SK Long Range Match brick still out of stock at Target Sports USA ($109.99 target), Brownells $129.99 and MidwayUSA $149.99; Norma TAC-22 unchanged. No cheaper shippable brick, restock, or new purchasable SK lot found.</description>
       <pubDate>Fri, 25 Dec 2026 09:21:00 -0500</pubDate>
       <guid isPermaLink="false">jw-20261225-ammo</guid>
-    </item>
-    <item>
-      <title>[Sensors] Extra Hebron sensors: county outage cleared, no quakes Dec 25</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>1:59 a.m. EST Dec 25: AEP Ohio shows no outage in Hebron 43025 and Licking County 0 customers out / 0 cases - the 95-customer case north of Newark reported Dec 24 has cleared. Extra PurpleAir context: 1-hour AQI Newark 1 (low confidence), Millersport 25, Pleasantville 20; 1-day 1, 52, 47 - no regional episode. No USGS earthquakes magnitude 1.5+ within 100 km. Groundwater well LI-6 near Hebron: depth to water 49.88 ft at 1:00 a.m., up from 49.83 ft Dec 24, within its recent range.</description>
-      <pubDate>Fri, 25 Dec 2026 01:59:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261225-extra-sensors</guid>
-    </item>
-    <item>
-      <title>[Hebron] Ice risk overnight Dec 24-25; roads otherwise clear</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>NWS Special Weather Statement sent 1:12 a.m. EST Dec 25 until 4:00 a.m.: drizzle with surface temperatures below freezing could create patchy slick spots on elevated/untreated surfaces, following the Dec 24 evening statement for scattered snow showers (an inch or less) on below-freezing pavement. OHGO all clear about 2:00 a.m.: no closures, serious crashes, flooding or icy-lane reports on I-70 at SR 37/SR 79 or US 40/SR 79/SR 37/SR 13; cameras mostly dry, air 28.9F at SR 79. Coverage degraded: ODOT RWIS pavement temperature/surface remained unreadable, so pavement temperature is unverified.</description>
-      <pubDate>Fri, 25 Dec 2026 01:55:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261225-conditions</guid>
-    </item>
-    <item>
-      <title>[River] South Fork 4.28 ft and falling; Buckeye Lake steady</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>South Fork Licking River near Hebron 4.28 ft at 12:15 a.m. EST Dec 25, falling, 6.72 ft below the 11 ft flood stage; no flood warnings at Hebron. Buckeye Lake 889.36 ft at 12:30 a.m., steady over 24 hours (provisional USGS).</description>
-      <pubDate>Fri, 25 Dec 2026 00:15:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261225-river</guid>
-    </item>
-    <item>
-      <title>[MemoMind] Three new plugins built Dec 24; install still whitelist-blocked</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Built Dec 24 at Gary's request: Live Sports (NFL/NBA/NHL/MLB/WNBA/MLS scores), Song ID (8-second glasses-microphone clip, AudD recognition with Gary's own token, synced lyrics), and Camp David Range Card (50-300 yd holds via Wrist Dope App Intent and iPhone Shortcut, recorded Norma TAC-22 DOPE as labelled fallback). All three remain install-blocked by the MemoMind Developer Workspace whitelist. Separately, B&amp;H Photo Video listed MemoMind One in stock Dec 24 at $499 with a $50 coupon in cart.</description>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261224-memomind-plugins</guid>
-    </item>
-    <item>
-      <title>[Hebron] Police 'Naughty and Nice List' post; village trumpet reel</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>Dec 24 Hebron Watch daily refresh found two new items, both from Dec 22: a Hebron Police Department festive 'Naughty and Nice List - final review' Facebook post and a Village of Hebron Christmas trumpet performance reel. Nothing new on meetings or village notices.</description>
-      <pubDate>Thu, 24 Dec 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261224-hebronwatch</guid>
-    </item>
-    <item>
-      <title>[Hebron] Roads clear, air Good early Dec 24</title>
-      <link>https://github.com/GMockus/jarvis-watch</link>
-      <description>OHGO all clear at 2:02 a.m. EST Dec 24: no incidents, closures, flooding or icy lanes on I-70 at SR 37/SR 79; cameras wet in light rain, 59F, visibility 10 miles. Village PurpleAir sensors Good, 1-hour AQI 1-2 (1-day 54-57). Coverage degraded: ODOT RWIS pavement temperature remained unreadable, a known gap, so pavement temperature is unverified.</description>
-      <pubDate>Thu, 24 Dec 2026 02:02:00 -0500</pubDate>
-      <guid isPermaLink="false">jw-20261224-conditions</guid>
     </item>
   </channel>
 </rss>
